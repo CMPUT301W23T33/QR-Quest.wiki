@@ -35,6 +35,7 @@ Note:
 
 # Conventions
 To ensure development process consolidation, some code conventions are adopted. These conventions may be subject to changes.
+
 **1. Order of declarations in a class.**
 - Documentation comment (Javadoc)
 - Class statement
@@ -42,7 +43,9 @@ To ensure development process consolidation, some code conventions are adopted. 
 - Instance variable. Order: public, protected, no access modifier, private
 - Constructors
 - Methods
+
 **2. Avoid the use of deprecated features.**
+
 **3. Avoid long lines of code that exceed the constraint line on the right. Don't be afraid to use newline if needed.**
 
 ## Javadoc
