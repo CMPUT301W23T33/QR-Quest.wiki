@@ -1,6 +1,6 @@
-# Team Meeting 0 - Feb 9, 2023
+## Team Meeting 0 - Feb 9, 2023
 
-## Attendees
+### Attendees
 - [ ] Thea Nguyen
 - [ ] Zijing Lu
 - [ ] Anh Dinh
@@ -8,7 +8,7 @@
 - [ ] Jay Pasrija
 - [ ] Michael Wolowyk
 
-## Work Progress
+### Work Progress
 
-## Planning
+### Planning
  
