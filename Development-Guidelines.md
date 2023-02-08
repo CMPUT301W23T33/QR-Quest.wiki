@@ -1,17 +1,17 @@
 # About
 This page covers a set of guidelines and conventions for the development process and may be subject to changes.
 Navigation:
-- [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki#development-guidelines)
-    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#meetings)
-    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#conventions-of-gitgithub-work-process)
-    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#pull-request-template)
+- [Development Guidelines](https://github.com/CMPUT301W23T33/QR-Quest/wiki#development-guidelines)
+    - [Meetings](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#meetings)
+    - [Conventions of Git/Github Work Process](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#conventions-of-gitgithub-work-process)
+    - [Pull Request Template](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#pull-request-template)
 - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#conventions)
-    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#javadoc)
-- [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#github-guidelines)
-    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#status)
-    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#type)
-    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#labels)
-    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#milestones)
+    - [javadoc](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#javadoc)
+- [Github Guidelines](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#github-guidelines)
+    - [Status](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#status)
+    - [Type](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#type)
+    - [Labels](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#labels)
+    - [Milestones](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#milestones)
 
 # Development Process
 ## Meetings
