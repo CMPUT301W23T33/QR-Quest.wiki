@@ -31,7 +31,7 @@ In this pull request, I have:
 - Fixed <C>
 
 Note:
-- B is implemented using <technology>.
+- B is implemented using technology D.
 
 # Conventions
 To ensure development process consolidation, some code conventions are adopted. These conventions may be subject to changes.
