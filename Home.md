@@ -1,0 +1,34 @@
+Welcome to the QR-Quest!
+
+# About
+This is a wiki documented for the project QR-Quest of CMPUT 301, Winter 2023, University of Alberta by team 33.
+
+The project aims to implement an Android application that allows users to hunt for QR codes/barcodes and earn points. Users may engage in rivalry in this application.
+
+# Members
+|          Name         |   CCID   |   Github   |
+|:---------------------:|:--------:|:----------:|
+| Thea Nguyen           | thiminhh | thea2506   |
+| Zijing Lu             | zijing8  | zijing8    |
+| Abinand Nanthananthan | nanthana | abinandn1  |
+| Anh Dinh              | dangviet | dvadinh    |
+| Jay Pasrija           | pasrija  | JayPasrija |
+| Michael Wolowyk       | wolowyk  | mic8404    |
+
+# Development Guidelines
+This page covers the project's development guidelines, including step-by-step instructions, developer guidelines, as well as comprehensive documentation.
+
+# Team Meetings
+This page contains the links to every meeting of the group
+
+# Product Backlog
+This page leads to the project board that manages the workflow of the project (user/owner requirements and development issues)
+
+# Wireframes, UI Mockups, Storyboard
+This page contains the wireframe, UI mockups and storyboard of the project
+
+# UML Diagrams
+This page contains the UML diagram, a meaningful object-oriented documentation
+
+# CRC Cards
+This page contains CRC cards that represent the bridging between activities (an object-oriented design)
