@@ -1,2 +1,0 @@
-- [Home](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#about)
-- [Development Guidelines](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#about)
