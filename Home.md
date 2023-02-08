@@ -38,3 +38,5 @@ This page contains the UML diagram, a meaningful object-oriented documentation.
 
 # CRC Cards
 This page contains CRC cards that represent the bridging between activities (an object-oriented design).
+
+[CRC Cards](https://github.com/CMPUT301W23T33/QR-Quest/wiki/CRC-Cards)
