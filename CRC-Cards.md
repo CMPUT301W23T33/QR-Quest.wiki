@@ -8,13 +8,6 @@ An early object-oriented analysis using CRC(Class, Responsibilities, Collaborato
 - PDF file
 - Text file
 
-## Cards
-- Player
-- Map (Location)
-- Camera 
-- QR Code
-- QR Code Scoring System
-- History QR Code (QR Code Storage)
-- Leaderboard (QR Score Storage)
+## UML Diagram Display
 
 
