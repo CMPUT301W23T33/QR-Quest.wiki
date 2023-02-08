@@ -21,16 +21,17 @@ This page covers the project's development guidelines, including step-by-step in
 [Development Guidelines](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines)
 
 # Team Meetings
-This page contains the links to every meeting of the group
+This page contains the links to every meeting of the group.
 
 # Product Backlog
-This page leads to the project board that manages the workflow of the project (user/owner requirements and development issues)
+This page leads to the project board that manages the workflow of the project (user/owner requirements and development issues).
+[Product Backlog](https://github.com/orgs/CMPUT301W23T33/projects/2)
 
 # Wireframes, UI Mockups, Storyboard
-This page contains the wireframe, UI mockups and storyboard of the project
+This page contains the wireframe, UI mockups and storyboard of the project.
 
 # UML Diagrams
-This page contains the UML diagram, a meaningful object-oriented documentation
+This page contains the UML diagram, a meaningful object-oriented documentation.
 
 # CRC Cards
-This page contains CRC cards that represent the bridging between activities (an object-oriented design)
+This page contains CRC cards that represent the bridging between activities (an object-oriented design).
