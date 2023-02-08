@@ -25,6 +25,7 @@ This page contains the links to every meeting of the group.
 
 # Product Backlog
 This page leads to the project board that manages the workflow of the project (user/owner requirements and development issues).
+
 [Product Backlog](https://github.com/orgs/CMPUT301W23T33/projects/2)
 
 # Wireframes, UI Mockups, Storyboard
