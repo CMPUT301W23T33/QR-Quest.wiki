@@ -1,5 +1,17 @@
 # About
 This page covers a set of guidelines and conventions for the development process and may be subject to changes.
+Navigation:
+- [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki#development-guidelines)
+    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#meetings)
+    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#conventions-of-gitgithub-work-process)
+    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#pull-request-template)
+- [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#conventions)
+    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#javadoc)
+- [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#github-guidelines)
+    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#status)
+    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#type)
+    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#labels)
+    - [link](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#milestones)
 
 # Development Process
 ## Meetings
@@ -25,6 +37,7 @@ In this pull request, I have:
 - Done <A>
 - Finished <B>
 - Fixed <C>
+
 Note:
 - B is implemented using <technology>.
 
@@ -76,14 +89,6 @@ There are 5 types of status:
 There are 2 types of issues:
 - User story: The requirements are given out by users/owners
 - Technical issues: All problems related to coding
-
-## Proposal
-This should only be used for technical issues type. There are 5 types of proposals:
-- Doc: Documentation-related problems (No code)
-- Bug: Reporting a bug
-- Urgent: A bug that needs fixing as soon as possible else it may make the member misses important deadlines or has a detrimental effect on the project if it is not fixed early and properly
-- Improve: A new technology is found that proposes better implementation (Example: ListView to RecyclerView)
-- Refine: Refine a code with a lot of bad coding practices, which is hard for other developers to interpret
 
 ## Labels
 By heading to the issues tab and clicking on the labels, the description of basic labels will be written right next to the labels.
