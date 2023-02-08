@@ -28,7 +28,7 @@ In this pull request, I have:
 Note:
 - B is implemented using <technology>.
 
-## Conventions
+# Conventions
 To ensure development process consolidation, some code conventions are adopted. These conventions may be subject to changes.
 **1. Order of declarations in a class.**
 - Documentation comment (Javadoc)
@@ -61,10 +61,10 @@ When documenting methods, `@param`, `@return`, and `@throws` should be used.
 * @throws "under which circumstances that the exception is thrown" 
 */
 ```
-## Github guidelines
+# Github guidelines
 For each issue, there are status, type, label and milestones that we need to take into account.
 
-### Status
+## Status
 There are 5 types of status:
 - Todo
 - In progress
@@ -72,12 +72,12 @@ There are 5 types of status:
 - Under Review
 - Done
 
-### Type
+## Type
 There are 2 types of issues:
 - User story: The requirements are given out by users/owners
 - Technical issues: All problems related to coding
 
-### Proposal
+## Proposal
 This should only be used for technical issues type. There are 5 types of proposals:
 - Doc: Documentation-related problems (No code)
 - Bug: Reporting a bug
@@ -85,13 +85,13 @@ This should only be used for technical issues type. There are 5 types of proposa
 - Improve: A new technology is found that proposes better implementation (Example: ListView to RecyclerView)
 - Refine: Refine a code with a lot of bad coding practices, which is hard for other developers to interpret
 
-### Labels
+## Labels
 By heading to the issues tab and clicking on the labels, the description of basic labels will be written right next to the labels.
 Some additional labels:
 - Risk level: Indicate the number of activities, and other issues that will be related to this issue. The more activities related to it, the higher its risk level is. There are three risk levels: low, medium and high
 - Size: Indicate the number of hours we need to spend to solve the issue. The harder an issue is to solve, the bigger the size is. There are 4 levels of size: 1, 3, 5, 8
 
-### Milestones
+## Milestones
 There are two milestones that we need to take into consideration in terms of completing issues of the project:
 - Project Part 3: Half-way Checkpoint
 - Project Part 4: Final Checkpoint
