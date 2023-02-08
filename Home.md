@@ -17,6 +17,7 @@ The project aims to implement an Android application that allows users to hunt f
 
 # Development Guidelines
 This page covers the project's development guidelines, including step-by-step instructions, developer guidelines, as well as comprehensive documentation.
+
 [Development](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines#about)
 
 # Team Meetings
