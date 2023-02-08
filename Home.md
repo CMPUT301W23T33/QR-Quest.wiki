@@ -23,6 +23,8 @@ This page covers the project's development guidelines, including step-by-step in
 # Team Meetings
 This page contains the links to every meeting of the group.
 
+[Team Meetings](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Team-Meeting)
+
 # Product Backlog
 This page leads to the project board that manages the workflow of the project (user/owner requirements and development issues).
 
