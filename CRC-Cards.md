@@ -19,4 +19,9 @@ An early object-oriented analysis using CRC(Class, Responsibilities, Collaborato
 - QR Code Scoring System (Analyze QR code to points)
 - Player Database (store players)
 
-
+|Class Name                     |
+|-------------------------------|
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
