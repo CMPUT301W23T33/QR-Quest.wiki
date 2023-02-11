@@ -21,7 +21,7 @@ An early object-oriented analysis using CRC(Class, Responsibilities, Collaborato
 
 |Class Name                     |
 |-------------------------------|
-| Responsibilities  | Collaborators |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Responsibilities| Collaborators |
+| -------------   | ------------- |
+| Content Cell    | Content Cell  |
+| Content Cell    | Content Cell  |
