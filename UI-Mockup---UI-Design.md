@@ -21,7 +21,7 @@ Related screens from the [Figma file](https://www.figma.com/file/T8uIppNutCaENGx
 ![Create user account](https://user-images.githubusercontent.com/90273567/218306244-03275845-4c5a-4615-bef7-ba8a996c45bb.png)
 
 - View/Edit your profile:
-![View your profile](https://user-images.githubusercontent.com/90273567/218326531-46cda375-3552-483e-b90c-9a0e4a3e07c8.png)
+![View your profile (1)](https://user-images.githubusercontent.com/90273567/218327168-1c65c241-f06c-4644-8ca4-71ab0c86fa18.png)
 
 - View/Search other users' profiles:
 ![Search other users' profiles](https://user-images.githubusercontent.com/90273567/218306295-0a5e8a83-cf58-468d-b20b-6b278edfd28d.png)
