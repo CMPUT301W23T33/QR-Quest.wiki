@@ -27,7 +27,7 @@ Related screens from the [Figma file](https://www.figma.com/file/T8uIppNutCaENGx
 ![Search other users' profiles](https://user-images.githubusercontent.com/90273567/218306295-0a5e8a83-cf58-468d-b20b-6b278edfd28d.png)
 
 - View leaderboard:
-![Leaderboard](https://user-images.githubusercontent.com/90273567/218310185-854f0585-7ec3-48bb-b738-cbe91a21b085.png)
+![Leaderboard (1)](https://user-images.githubusercontent.com/90273567/218310934-fd5d5d79-e521-470b-ab6a-47ae2fe78e5e.png)
 
 - Search QR Code:
 ![Search QR Code](https://user-images.githubusercontent.com/90273567/218306343-f3e42c4a-616c-4318-9a91-116142f58af7.png)
