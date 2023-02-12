@@ -32,6 +32,7 @@ This page leads to the project board that manages the workflow of the project (u
 
 # Wireframes, UI Mockups, Storyboard
 This page contains the wireframe, UI mockups and storyboard of the project.
+
 [UI Mockup UI Design](https://github.com/CMPUT301W23T33/QR-Quest/wiki/UI-Mockup---UI-Design)
 
 # UML Diagram
