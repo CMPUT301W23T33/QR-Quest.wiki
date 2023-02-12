@@ -5,11 +5,9 @@
 This is our first draft of the QR app. It is a simple, black-and-white theme with no typography.
 ![Mockup_desgin](https://user-images.githubusercontent.com/90273567/218305721-7220cf05-7899-49d9-a789-67551cfd8b5c.png)
 
-
 ## UI Design
 This is our official UI design.
-![Section 2](https://user-images.githubusercontent.com/90273567/218305991-b8dbcb0a-cc37-450e-9e14-87cb4c51c124.png)
-
+![Oficial_design](https://user-images.githubusercontent.com/90273567/218306503-0093b2c1-99ce-4dad-b261-aa7441f7f0a8.png)
 
 ## Storyboard
 Related screens from the [Figma file](https://www.figma.com/file/T8uIppNutCaENGx5ZnMaDB/UI-Design?node-id=31%3A144&t=LkWzGIGMEvLKtikn-1)
