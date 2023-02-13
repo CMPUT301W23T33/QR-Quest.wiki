@@ -1,1 +1,2 @@
 [Team Meeting 0 - Feb 9](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Team-Meeting-0---Feb-9)
+[Team Meeting 1 - Feb 16](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Team-Meeting-1---Feb-16)
