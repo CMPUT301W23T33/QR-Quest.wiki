@@ -7,7 +7,7 @@ This is our first draft of the QR app. It is a simple, black-and-white theme wit
 
 ## UI Design
 This is our official UI design.
-![Section 2](https://user-images.githubusercontent.com/90273567/218310131-7b2b62b2-a819-4482-8210-1a13664ea5da.png)
+![Section 2](https://user-images.githubusercontent.com/90273567/224823007-57f72e21-ff59-4232-b4f5-12fc43948205.png)
 
 ## Storyboard
 Related screens from the [Figma file](https://www.figma.com/file/T8uIppNutCaENGx5ZnMaDB/UI-Design?node-id=31%3A144&t=LkWzGIGMEvLKtikn-1)
@@ -15,7 +15,7 @@ Related screens from the [Figma file](https://www.figma.com/file/T8uIppNutCaENGx
 ![QR Code View](https://user-images.githubusercontent.com/90273567/218306399-ba872d6a-fcc7-4581-b4b7-b51ddc04311f.png)
 
 - Add a new QR code:
-![Add   View a new QR Code](https://user-images.githubusercontent.com/90273567/218306185-a54c532e-32ea-4bc8-8f8c-bbb7923678ba.png)
+![Add   View a new QR Code (1)](https://user-images.githubusercontent.com/90273567/224825012-d628c8dd-8bdc-4932-af74-255709658e96.png)
 
 - Create a new account:
 ![Create user account](https://user-images.githubusercontent.com/90273567/218306244-03275845-4c5a-4615-bef7-ba8a996c45bb.png)
