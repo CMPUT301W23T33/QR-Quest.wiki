@@ -7,8 +7,8 @@ An intermediate object-oriented analysis using a UML diagram focuses on displayi
 
 **Files**:
 - PDF file
+- PNG file
 
 ## UML Diagram Display
-Incomplete
-
+![CMPUT301ProjectUML](https://user-images.githubusercontent.com/77420355/224625215-2ef35628-8ac1-45fa-a3ad-00577e16d59c.png)
 
