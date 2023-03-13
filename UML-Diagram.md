@@ -10,5 +10,6 @@ An intermediate object-oriented analysis using a UML diagram focuses on displayi
 - PNG file
 
 ## UML Diagram Display
+(Open in a new tab for better clarity)
 ![CMPUT301ProjectUML](https://user-images.githubusercontent.com/77420355/224625215-2ef35628-8ac1-45fa-a3ad-00577e16d59c.png)
 
