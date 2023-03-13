@@ -13,8 +13,8 @@ An intermediate object-oriented analysis using a UML diagram focuses on displayi
 (Open in a new tab for better clarity)
 
 ### PNG
-![CMPUT301ProjectUMLv2 drawio](https://user-images.githubusercontent.com/77420355/224672294-123046c9-4153-454b-b72e-c4eeff177f9f.png)
+![yes](https://user-images.githubusercontent.com/90273567/224839784-5dd4bf3c-9fc1-49fb-a96c-b32b225b7c9c.png)
 
 
 ### PDF
-[CMPUT301ProjectUMLCheckpoint3v1.pdf](https://github.com/CMPUT301W23T33/QR-Quest/files/10956123/CMPUT301ProjectUMLCheckpoint3v1.pdf)
+[CMPUT301ProjectUMLv2.drawio (1).pdf](https://github.com/CMPUT301W23T33/QR-Quest/files/10962216/CMPUT301ProjectUMLv2.drawio.1.pdf)
