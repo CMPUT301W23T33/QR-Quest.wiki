@@ -24,6 +24,8 @@ Related screens from the [Figma file](https://www.figma.com/file/T8uIppNutCaENGx
 ![View your profile](https://user-images.githubusercontent.com/90273567/229617829-dfa8c7d9-7188-4389-9fa0-1a6606d2ad9d.png)
 
 - View/Search other users' profiles:
+![Search other users' profiles](https://user-images.githubusercontent.com/90273567/229618973-864f5e60-057e-46a0-a860-99131614da22.png)
+
 
 - View leaderboard:
 ![Leaderboard (1)](https://user-images.githubusercontent.com/90273567/218310934-fd5d5d79-e521-470b-ab6a-47ae2fe78e5e.png)
