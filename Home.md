@@ -39,8 +39,3 @@ This page contains the wireframe, UI mockups and storyboard of the project.
 This page contains the UML diagram, a meaningful object-oriented documentation.
 
 [UML Diagram](https://github.com/CMPUT301W23T33/QR-Quest/wiki/UML-Diagram)
-
-# CRC Cards
-This page contains CRC cards that represent the bridging between activities (an object-oriented design).
-
-[CRC Cards](https://github.com/CMPUT301W23T33/QR-Quest/wiki/CRC-Cards)
