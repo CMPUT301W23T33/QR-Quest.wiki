@@ -13,7 +13,7 @@ An intermediate object-oriented analysis using a UML diagram focuses on displayi
 (Open in a new tab for better clarity)
 
 ### PNG
-![CMPUT301ProjectUML](https://user-images.githubusercontent.com/77420355/229410313-753bd163-20dd-4187-916b-513a2a97ac1a.png)
+![CMPUT301ProjectFinalUML (1)](https://user-images.githubusercontent.com/77420355/229635892-be227c88-5d8f-418d-9c0e-a25aa514ab9d.png)
 
 
 ### PDF
