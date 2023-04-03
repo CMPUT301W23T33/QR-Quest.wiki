@@ -17,5 +17,6 @@ An intermediate object-oriented analysis using a UML diagram focuses on displayi
 
 
 ### PDF
-[CMPUT301ProjectUML.pdf](https://github.com/CMPUT301W23T33/QR-Quest/files/11134662/CMPUT301ProjectUML.1.pdf)
+[CMPUT301ProjectUMLFinalVersion.pdf](https://github.com/CMPUT301W23T33/QR-Quest/files/11142775/CMPUT301ProjectUMLFinalVersion.pdf)
+
 
