@@ -21,20 +21,17 @@ Related screens from the [Figma file](https://www.figma.com/file/T8uIppNutCaENGx
 ![Create user account](https://user-images.githubusercontent.com/90273567/229617761-2fbe1932-6af1-4144-966e-254a8898830e.png)
 
 - View/Edit your profile:
-![View your profile](https://user-images.githubusercontent.com/90273567/229617829-dfa8c7d9-7188-4389-9fa0-1a6606d2ad9d.png)
+![View your profile (1)](https://user-images.githubusercontent.com/90273567/229620558-96e74ca1-c89b-43de-b630-fef1d6913aa4.png)
+
 
 - View/Search other users' profiles:
 ![Search other users' profiles](https://user-images.githubusercontent.com/90273567/229618973-864f5e60-057e-46a0-a860-99131614da22.png)
 
-
 - View leaderboard:
-![Leaderboard (1)](https://user-images.githubusercontent.com/90273567/218310934-fd5d5d79-e521-470b-ab6a-47ae2fe78e5e.png)
-
-- Search QR Code:
-![Search QR Code](https://user-images.githubusercontent.com/90273567/218306343-f3e42c4a-616c-4318-9a91-116142f58af7.png)
+![Leaderboard](https://user-images.githubusercontent.com/90273567/229619067-afd66e22-cdc5-4864-b288-2397b81ed399.png)
 
 - Locate the QR Code on the map:
-![Locate QR Code](https://user-images.githubusercontent.com/90273567/218306363-008bcfa2-f9b8-4abf-a1b3-a6c2ab455838.png)
+![Locate QR Code](https://user-images.githubusercontent.com/90273567/229619201-54c6318e-22f0-449b-bb4a-3cecd587b0dc.png)
 
 - Add a comment:
-![Add a comment](https://user-images.githubusercontent.com/90273567/218306381-1cf7476e-c3aa-4ad2-9d73-68e45bb06d87.png)
+![Add a comment](https://user-images.githubusercontent.com/90273567/229619288-09f4d0e5-b461-4cff-b8f3-a7694f448e6d.png)
