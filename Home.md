@@ -1,11 +1,13 @@
 Welcome to the QR-Quest!
 
 # About
+
 This is a wiki documented for the project QR-Quest of CMPUT 301, Winter 2023, University of Alberta by team 33.
 
 The project aims to implement an Android application that allows users to hunt for QR codes/barcodes and earn points. Users may engage in rivalry in this application.
 
 # Members
+
 |          Name         |   CCID   |   Github   |
 |:---------------------:|:--------:|:----------:|
 | Thea Nguyen           | thiminhh | thea2506   |
@@ -15,27 +17,25 @@ The project aims to implement an Android application that allows users to hunt f
 | Jay Pasrija           | pasrija  | JayPasrija |
 | Michael Wolowyk       | wolowyk  | mic8404    |
 
-# Development Guidelines
+# Development Guidelines - In progress
+
 This page covers the project's development guidelines, including step-by-step instructions, developer guidelines, as well as comprehensive documentation.
 
-[Development Guidelines](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines)
+# Team Meetings - In progress
 
-# Team Meetings
 This page contains the links to every meeting of the group.
 
-[Team Meetings](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Team-Meeting)
+# Product Backlog 
 
-# Product Backlog
 This page leads to the project board that manages the workflow of the project (user/owner requirements and development issues).
 
-[Product Backlog](https://github.com/orgs/CMPUT301W23T33/projects/2)
+[Product Backlog](https://github.com/orgs/UAlberta-CMPUT401/projects/35/views/1)
 
-# Wireframes, UI Mockups, Storyboard
+# Wireframes, UI Mockups, Storyboard - In progress
+
 This page contains the wireframe, UI mockups and storyboard of the project.
 
-[Wireframes, UI Mockups, Storyboard](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Wireframes,-UI-Mockups,-Storyboard)
+# UML Diagram - In progress
 
-# UML Diagram
 This page contains the UML diagram, a meaningful object-oriented documentation.
 
-[UML Diagram](https://github.com/CMPUT301W23T33/QR-Quest/wiki/UML-Diagram)
