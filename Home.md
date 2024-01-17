@@ -31,11 +31,14 @@ This page leads to the project board that manages the workflow of the project (u
 
 [Product Backlog](https://github.com/orgs/UAlberta-CMPUT401/projects/35/views/1)
 
-# Wireframes, UI Mockups, Storyboard - In progress
+# Wireframes, UI Mockups, Storyboard
 
 This page contains the wireframe, UI mockups and storyboard of the project.
 
-# UML Diagram - In progress
+[Click](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Wireframes,-UI-Mockups,-Storyboard)
+
+# UML Diagram
 
 This page contains the UML diagram, a meaningful object-oriented documentation.
 
+[UML Diagram](https://github.com/CMPUT301W23T33/QR-Quest/wiki/UML-Diagram)
