@@ -17,13 +17,17 @@ The project aims to implement an Android application that allows users to hunt f
 | Jay Pasrija           | pasrija  | JayPasrija |
 | Michael Wolowyk       | wolowyk  | mic8404    |
 
-# Development Guidelines - In progress
+# Development Guidelines
 
 This page covers the project's development guidelines, including step-by-step instructions, developer guidelines, as well as comprehensive documentation.
 
-# Team Meetings - In progress
+[Click here](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Development-Guidelines)
+
+# Team Meetings
 
 This page contains the links to every meeting of the group.
+
+[Schedule](https://github.com/CMPUT301W23T33/QR-Quest/wiki/UML-Diagram)
 
 # Product Backlog 
 
@@ -35,7 +39,7 @@ This page leads to the project board that manages the workflow of the project (u
 
 This page contains the wireframe, UI mockups and storyboard of the project.
 
-[Click](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Wireframes,-UI-Mockups,-Storyboard)
+[Click here](https://github.com/CMPUT301W23T33/QR-Quest/wiki/Wireframes,-UI-Mockups,-Storyboard)
 
 # UML Diagram
 
